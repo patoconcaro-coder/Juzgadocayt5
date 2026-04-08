@@ -1,0 +1,108 @@
+{
+  "_comentario": "Plantilla para un caso nuevo. Completar con datos del expediente. Copiar a casos/<nombre>/caso.json",
+
+  "modelo": "POLLINA",
+  "caso": "nombre_del_actor",
+
+  "reemplazos": [
+
+    {
+      "_nota": "NOMBRE DEL ACTOR — aparece en múltiples lugares con versalitas (smallCaps). Buscar el texto exacto con inspect_modelo.py",
+      "buscar": "MARÍA ANGÉLICA POLLINA",
+      "reemplazar_con": "🟨[FALTA INFORMACIÓN EN EXPEDIENTE]🟨"
+    },
+
+    {
+      "_nota": "Número de expediente completo tal como aparece en el modelo",
+      "buscar": "349846/2021-0",
+      "reemplazar_con": "🟨[FALTA INFORMACIÓN EN EXPEDIENTE]🟨"
+    },
+
+    {
+      "_nota": "Número de juzgado",
+      "buscar": "N°19",
+      "reemplazar_con": "🟨[FALTA INFORMACIÓN EN EXPEDIENTE]🟨"
+    },
+
+    {
+      "_nota": "Número de secretaría",
+      "buscar": "N°38",
+      "reemplazar_con": "🟨[FALTA INFORMACIÓN EN EXPEDIENTE]🟨"
+    },
+
+    {
+      "_nota": "Actuación de la demanda — formato EX-YYYY-XXXXXXX-GCABA-JCAYTN° o similar. Ver expediente digital, primera actuación del letrado actor.",
+      "buscar": "🟨[ACTUACIÓN DEMANDA DEL MODELO]🟨",
+      "reemplazar_con": "🟨[FALTA INFORMACIÓN EN EXPEDIENTE]🟨"
+    },
+
+    {
+      "_nota": "Actuación de habilitación de instancia — del juzgado, ordena correr traslado",
+      "buscar": "🟨[ACTUACIÓN HABILITACIÓN DEL MODELO]🟨",
+      "reemplazar_con": "🟨[FALTA INFORMACIÓN EN EXPEDIENTE]🟨"
+    },
+
+    {
+      "_nota": "Actuación de contestación del GCBA — firmada por Bertozzi u otro apoderado",
+      "buscar": "🟨[ACTUACIÓN CONTESTACIÓN DEL MODELO]🟨",
+      "reemplazar_con": "🟨[FALTA INFORMACIÓN EN EXPEDIENTE]🟨"
+    },
+
+    {
+      "_nota": "Actuación de apertura a prueba o audiencia preliminar",
+      "buscar": "🟨[ACTUACIÓN APERTURA PRUEBA DEL MODELO]🟨",
+      "reemplazar_con": "🟨[FALTA INFORMACIÓN EN EXPEDIENTE]🟨"
+    },
+
+    {
+      "_nota": "Actuación del informe DGLH — empieza con IF-YYYY-XXXXXXX-GCABA-DGALH",
+      "buscar": "🟨[ACTUACIÓN INFORME DGLH DEL MODELO]🟨",
+      "reemplazar_con": "🟨[FALTA INFORMACIÓN EN EXPEDIENTE]🟨"
+    },
+
+    {
+      "_nota": "Actuación de alegatos",
+      "buscar": "🟨[ACTUACIÓN ALEGATOS DEL MODELO]🟨",
+      "reemplazar_con": "🟨[FALTA INFORMACIÓN EN EXPEDIENTE]🟨"
+    },
+
+    {
+      "_nota": "Actuación del dictamen fiscal",
+      "buscar": "🟨[ACTUACIÓN DICTAMEN FISCAL DEL MODELO]🟨",
+      "reemplazar_con": "🟨[FALTA INFORMACIÓN EN EXPEDIENTE]🟨"
+    },
+
+    {
+      "_nota": "Actuación de llamado a sentencia",
+      "buscar": "🟨[ACTUACIÓN LLAMADO SENTENCIA DEL MODELO]🟨",
+      "reemplazar_con": "🟨[FALTA INFORMACIÓN EN EXPEDIENTE]🟨"
+    },
+
+    {
+      "_nota": "Período de las diferencias salariales — ej: 'enero de 2018 a diciembre de 2022'",
+      "buscar": "🟨[PERÍODO DEL MODELO]🟨",
+      "reemplazar_con": "🟨[FALTA INFORMACIÓN EN EXPEDIENTE]🟨"
+    },
+
+    {
+      "_nota": "REEMPLAZOS DE GÉNERO — si el nuevo actor es masculino y el modelo es femenino, agregar entradas como estas:",
+      "buscar": "la actora",
+      "reemplazar_con": "el actor"
+    },
+    {
+      "buscar": "La actora",
+      "reemplazar_con": "El actor"
+    },
+    {
+      "buscar": "demandante",
+      "reemplazar_con": "demandante"
+    },
+
+    {
+      "_nota": "RUBROS — Si el caso tiene rubros distintos, usar reemplazos de texto para cada rubro que cambie. El texto exacto surge del modelo inspeccionado con inspect_modelo.py",
+      "buscar": "🟨[NOMBRE RUBRO MODELO]🟨",
+      "reemplazar_con": "🟨[NOMBRE RUBRO NUEVO]🟨"
+    }
+
+  ]
+}
